@@ -1,0 +1,16 @@
+{
+    "usernameField": {
+        "primary": "#username",
+        "alternates": ["input#username", "input[name='username']"]
+    },
+    "passwordField": {
+        "primary": "#password",
+        "alternates": ["input#password", "input[name='password']"]
+    },
+    "loginButton": {
+        "primary": "#broken-submit",
+        "alternates": []
+    }
+}
+
+

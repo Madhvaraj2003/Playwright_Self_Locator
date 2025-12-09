@@ -1,0 +1,7 @@
+{
+  "firstProductAddButton": {
+    "primary": "button.add-to-cart",
+    "alternates": ["text=Add to cart", "button[data-action='add']"],
+    "confidence": 0.9
+  }
+}
