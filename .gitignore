@@ -1,0 +1,12 @@
+node_modules/
+reports/
+reports/playwright-report/
+backups/
+failures/
+.env
+.DS_Store
+package-lock.json
+coverage/
+/.idea/
+.vscode/
+*.log
